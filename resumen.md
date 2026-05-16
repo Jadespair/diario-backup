@@ -1,1 +1,1 @@
-Resumen general del diario
+Resumen definitivo - publicado
