@@ -1,0 +1,1 @@
+Resumen general del diario
