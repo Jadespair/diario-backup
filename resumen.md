@@ -1,1 +1,1 @@
-Resumen general del diario
+Resumen editado - version borrador
